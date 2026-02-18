@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1771434261080,
+    "nombre": "Laptop Gamer",
+    "precio": 1500,
+    "stock": 10
+  },
+  {
+    "id": 1771435479582,
+    "nombre": "PC Prueba",
+    "precio": 1000,
+    "stock": 2
+  }
+]
